@@ -1,0 +1,11 @@
+> python registrar_modelo.py
+Successfully registered model 'wine-classifier'.
+Created version '1' of model 'wine-classifier'.
+Melhor run: RandomForest
+  accuracy : 1.000
+  run_id   : 79b649f8c8134d1aab75b9e091a7aee9
+
+Registrado 'wine-classifier' versão 1
+Alias @champion -> versão 1
+
+Para carregar em qualquer lugar: models:/wine-classifier@champion

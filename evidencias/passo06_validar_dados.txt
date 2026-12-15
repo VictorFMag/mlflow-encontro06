@@ -1,0 +1,5 @@
+> python validar_dados.py
+Dataset: 178 linhas, 4 colunas
+✓ Dados válidos: todos os checks passaram
+✗ Schema rejeitou os dados (esperado):
+  Column 'alcohol' failed element-wise validator number 0: in_range(8.0, 16.0) failure cases: 99.0

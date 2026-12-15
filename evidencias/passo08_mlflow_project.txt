@@ -1,0 +1,16 @@
+> $env:MLFLOW_TRACKING_URI = "http://127.0.0.1:5000"
+> mlflow run . -P n_estimators=200 -P max_depth=8 --experiment-name wine-classification --env-manager local
+INFO mlflow.projects.backend.local: === Running command 'python pipeline_ml.py --n_estimators 200 --max_depth 8' in run with ID '077e8eaad9fd4e72afe7e37f153c25a6' ===
+Treino: 142 amostras | Teste: 36 amostras
+
+Treinando LogisticRegression...
+  accuracy=1.000 | f1=1.000 | run_id=eddef13adb544470853c6d1b5f91c009
+
+Treinando RandomForest...
+  accuracy=1.000 | f1=1.000 | run_id=4e35a1cd0333451abc90d36ab0b735c2
+
+Treinando GradientBoosting...
+  accuracy=0.944 | f1=0.944 | run_id=30fafe9f19f444b495db10918d27f798
+
+Treino concluído. Veja os runs em http://127.0.0.1:5000
+INFO mlflow.projects: === Run (ID '077e8eaad9fd4e72afe7e37f153c25a6') succeeded ===

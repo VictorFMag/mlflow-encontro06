@@ -1,0 +1,4 @@
+﻿> mlflow --version
+mlflow, version 3.18.1
+> $env:PREFECT_HOME
+<pasta-do-projeto>\.venv\..\prefect_home

@@ -1,0 +1,13 @@
+> python pipeline_ml.py
+Treino: 142 amostras | Teste: 36 amostras
+
+Treinando LogisticRegression...
+  accuracy=1.000 | f1=1.000 | run_id=f7a99c109eac44d0bebf4edef37e7d14
+
+Treinando RandomForest...
+  accuracy=1.000 | f1=1.000 | run_id=79b649f8c8134d1aab75b9e091a7aee9
+
+Treinando GradientBoosting...
+  accuracy=0.944 | f1=0.944 | run_id=22952910a89349a8b746fcf9763177b5
+
+Treino concluído. Veja os runs em http://127.0.0.1:5000

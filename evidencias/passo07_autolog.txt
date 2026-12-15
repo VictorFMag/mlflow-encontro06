@@ -1,0 +1,2 @@
+> python autolog_demo.py
+Run 'RF-autolog' concluído. Compare com o run 'RandomForest' na interface.
